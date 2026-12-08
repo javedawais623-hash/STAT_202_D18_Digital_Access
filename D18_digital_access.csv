@@ -1,0 +1,321 @@
+Record_ID,Recorded_Date,Group,Adults_In_Home,Connected_Devices,Monthly_Data_Budget_PKR,Site_Code,Initial_Estimate,Revised_Estimate,Location_District,Age_Years,Age_Group,Gender,Education_Level,Connection_Type,Billing_Type,Weekly_Data_Use_GB,Download_Speed_Mbps,Service_Interruptions_Per_Month
+D18-0143,2025-02-04,Urban,3,4,,C,4,4,Multan,47,35–49,Nonbinary,Bachelor degree,Fixed broadband,Prepaid,37,21,11
+D18-0007,2025-01-20,Urban,5,7,1188,C,8,7,Haripur,28,25–34,Man,Primary or less,Mixed,Prepaid,11,63,7
+D18-0137,2025-09-29,Rural,2,7,4163,C,6,6,Haripur,36,35–49,Woman,Bachelor degree,Mixed,Postpaid,23,21,8
+D18-0170,2025-01-23,Rural,2,8,1542,C,7,8,Sialkot,58,50–64,Man,Secondary,Mobile,Postpaid,24,80,8
+D18-0255,2025-08-30,Urban,6,8,1766,N,6,8,Multan,74,65–80,Woman,Primary or less,Mobile,Prepaid,51,80,8
+D18-0017,2025-10-18,Periurban,3,6,1777,C,7,7,Multan,42,35–49,Nonbinary,Primary or less,Mobile,Postpaid,6,63,6
+D18-0019,2025-01-15,Periurban,5,9,5216,N,10,8,Sialkot,38,35–49,Woman,Bachelor degree,Mixed,Prepaid,65,100,9
+D18-0092,2025-01-09,Rural,3,6,3263,N,6,4,Sialkot,31,25–34,Man,Bachelor degree,Mobile,Postpaid,12,40,11
+D18-0194,2025-08-12,Periurban,2,2,1379,N,4,0,Haripur,27,25–34,Woman,Primary or less,Fixed broadband,Postpaid,22,74,6
+D18-0042,2025-03-01,Periurban,3,7,4439,C,8,7,Haripur,20,18–24,Man,Secondary,Mixed,Postpaid,32,32,1
+D18-0245,2025-10-13,Periurban,6,6,456,C,5,6,Kasur,35,35–49,Woman,Higher secondary,Fixed broadband,Prepaid,67,65,3
+D18-0312,2025-08-14,Rural,5,10,6835,N,10,10,Sialkot,48,35–49,Prefer not to say,Postgraduate,Mixed,Postpaid,57,58,9
+D18-0009,2025-11-03,Urban,5,4,3206,S,2,1,Sialkot,41,35–49,Nonbinary,Primary or less,Mixed,Postpaid,46,42,8
+D18-0026,2025-04-17,Urban,1,0,2241,C,1,0,Sialkot,40,35–49,Man,Postgraduate,Mixed,Postpaid,1,81,11
+D18-0212,2025-01-13,Periurban,4,3,5547,C,5,4,Multan,32,25–34,Man,Diploma,Mixed,Prepaid,10,86,9
+D18-0048,2025-03-18,Urban,5,9,2757,N,9,8,Sialkot,32,25–34,Man,Postgraduate,Mobile,Postpaid,17,51,10
+D18-0294,2025-10-08,Urban,2,2,5992,S,4,2,Multan,59,50–64,Man,Secondary,Mobile,Prepaid,1,36,5
+D18-0138,2025-04-23,Rural,3,3,1685,C,0,4,Kasur,28,25–34,Woman,Higher secondary,Mixed,Postpaid,30,24,10
+D18-0030,2025-08-28,Rural,7,11,5070,S,9,11,Sialkot,46,35–49,Man,Primary or less,Fixed broadband,Prepaid,19,52,5
+D18-0185,2025-01-02,Periurban,7,9,1409,C,11,8,Multan,30,25–34,Woman,Higher secondary,Mixed,Postpaid,60,22,6
+D18-0308,2025-12-25,Urban,3,4,1699,C,3,6,Multan,42,35–49,Man,Primary or less,Fixed broadband,Postpaid,36,35,7
+D18-0110,2025-07-29,Rural,5,5,820,N,4,4,Haripur,41,35–49,Woman,Postgraduate,Mixed,Postpaid,1,61,10
+D18-0197,2025-05-18,Urban,3,4,5197,C,8,4,Haripur,52,50–64,Man,Primary or less,Fixed broadband,Prepaid,22,79,7
+D18-0127,2025-05-18,Rural,6,7,2535,S,9,8,Sialkot,60,50–64,Man,Postgraduate,Mixed,Prepaid,45,98,6
+D18-0214,2025-09-13,Urban,2,1,434,C,1,0,Multan,42,35–49,Prefer not to say,Diploma,Mobile,Postpaid,30,7,10
+D18-0075,2025-09-08,Urban,5,7,4529,C,6,8,Kasur,34,25–34,Nonbinary,Primary or less,Mobile,Postpaid,60,81,12
+D18-0116,2025-02-14,Rural,4,6,2421,C,9,6,Haripur,29,25–34,Man,Bachelor degree,Mixed,Prepaid,35,45,7
+D18-0114,2025-06-26,Periurban,6,9,6642,S,10,8,Multan,46,35–49,Woman,Higher secondary,Fixed broadband,Postpaid,56,24,13
+D18-0010,2025-08-06,Periurban,6,12,5125,N,11,13,Haripur,25,25–34,Woman,Secondary,Fixed broadband,Postpaid,69,60,5
+D18-0223,2025-01-27,Periurban,3,4,4757,C,0,5,Haripur,47,35–49,Man,Primary or less,Mixed,Prepaid,2,67,12
+D18-0096,2025-03-08,Periurban,4,6,4332,S,5,7,Sialkot,32,25–34,Man,Higher secondary,Fixed broadband,Prepaid,30,112,8
+D18-0307,2025-07-19,Rural,5,9,2386,C,10,8,Multan,69,65–80,Man,Primary or less,Mobile,Prepaid,63,109,9
+D18-0027,2025-08-11,Rural,6,9,1203,C,8,9,Haripur,51,50–64,Man,Primary or less,Fixed broadband,Postpaid,81,112,1
+D18-0289,2025-11-09,Urban,2,1,4940,N,0,2,Haripur,39,35–49,Woman,Primary or less,Fixed broadband,Prepaid,37,78,12
+D18-0286,2025-12-02,Urban,3,4,3823,C,5,4,Sialkot,23,18–24,Nonbinary,Diploma,Mixed,Postpaid,40,95,4
+D18-0178,2025-10-10,Rural,7,10,2154,C,8,12,Sialkot,27,25–34,Woman,Diploma,Mobile,Prepaid,58,62,11
+D18-0313,2025-12-13,Rural,3,6,2636,N,9,5,Haripur,61,50–64,Man,Higher secondary,Mixed,Prepaid,62,15,8
+D18-0213,2025-05-01,Urban,5,6,1235,C,8,6,Multan,34,25–34,Man,Bachelor degree,Mixed,Postpaid,67,44,2
+D18-0089,2025-07-31,Periurban,6,7,3896,S,7,7,Sialkot,30,25–34,Man,Secondary,Fixed broadband,Postpaid,56,71,4
+D18-0282,2025-10-10,Periurban,6,10,5861,C,8,12,Multan,57,50–64,Woman,Diploma,Fixed broadband,Postpaid,61,31,5
+D18-0052,2025-04-27,Periurban,5,5,2997,S,5,6,Multan,62,50–64,Woman,Diploma,Fixed broadband,Postpaid,77,21,3
+D18-0158,2025-10-25,Urban,7,9,5346,C,8,8,Kasur,48,35–49,Woman,Diploma,Fixed broadband,Postpaid,92,29,13
+D18-0284,2025-02-03,Periurban,5,6,6065,N,8,7,Kasur,33,25–34,Man,Secondary,Mixed,Prepaid,86,32,6
+D18-0136,2025-09-26,Rural,4,7,3664,S,8,7,Haripur,50,50–64,Man,Diploma,Mixed,Prepaid,60,36,3
+D18-0199,2025-12-09,Periurban,2,6,1681,C,5,8,Kasur,42,35–49,Woman,Secondary,Fixed broadband,Postpaid,8,90,8
+D18-0190,2025-01-21,Periurban,7,11,6453,C,11,12,Haripur,69,65–80,Woman,Primary or less,Fixed broadband,Prepaid,12,76,6
+D18-0018,2025-08-08,Periurban,3,2,3979,C,6,1,Sialkot,52,50–64,Woman,Bachelor degree,Fixed broadband,Postpaid,15,53,3
+D18-0037,2025-02-27,Urban,7,11,6418,C,10,11,Kasur,37,35–49,Woman,Secondary,Fixed broadband,Prepaid,46,66,8
+D18-0148,2025-10-21,Urban,5,4,1297,N,2,4,Haripur,52,50–64,Woman,Higher secondary,Mixed,Prepaid,60,97,5
+D18-0292,2025-03-21,Periurban,3,4,6828,C,3,3,Kasur,23,18–24,Woman,Secondary,Mixed,Postpaid,19,80,5
+D18-0124,2025-03-21,Urban,3,1,1922,N,1,0,Multan,61,50–64,Man,Postgraduate,Mobile,Postpaid,35,44,6
+D18-0173,2025-08-06,Urban,7,10,1838,N,9,9,Multan,36,35–49,Man,Bachelor degree,Mobile,Postpaid,43,21,7
+D18-0041,2025-08-06,Rural,5,8,3574,N,10,7,Kasur,28,25–34,Man,Primary or less,Mobile,Postpaid,69,90,7
+D18-0277,2025-08-28,Rural,6,8,1895,C,8,8,Haripur,36,35–49,Man,Primary or less,Mobile,Prepaid,40,25,10
+D18-0031,2025-07-24,Urban,5,7,5571,S,6,6,Kasur,43,35–49,Man,Postgraduate,Mixed,Prepaid,23,2,9
+D18-0013,2025-04-15,Periurban,6,14,3968,N,14,15,Multan,64,50–64,Woman,Higher secondary,Mixed,Prepaid,61,33,13
+D18-0234,2025-12-12,Urban,7,8,2380,S,7,9,Sialkot,53,50–64,Woman,Higher secondary,Fixed broadband,Postpaid,73,46,9
+D18-0099,2025-07-10,Periurban,5,7,4379,C,5,5,Sialkot,46,35–49,Man,Diploma,Mobile,Prepaid,25,32,5
+D18-0001,2025-06-24, rural ,3,4,384,S,1,3,Kasur,31,25–34,Woman,Higher secondary,Mobile,Prepaid,23,41,4
+D18-0169,27-Feb-2025,Periurban,5,8,3186,N,7,7,Sialkot,28,25–34,Man,Higher secondary,Fixed broadband,Prepaid,25,80,9
+D18-0221,2025-02-03,Rural,6,9,2881,N,9,10,Multan,56,50–64,Woman,Primary or less,Mixed,Postpaid,56,54,5
+D18-0211,2025-05-11,Periurban,4,7,3556,C,4,7,Haripur,59,50–64,Man,Secondary,Mobile,Postpaid,24,93,9
+D18-0051,2025-10-09,Urban,6,10,742,S,9,11,Multan,32,25–34,Woman,Postgraduate,Mixed,Postpaid,15,62,2
+D18-0260,2025-10-28,Urban,6,7,3538,C,7,6,Multan,54,50–64,Man,Primary or less,Fixed broadband,Prepaid,71,34,7
+D18-0119,24-Mar-2025,Rural,6,6,4203,S,4,6,Kasur,45,35–49,Man,Higher secondary,Mobile,Prepaid,69,88,7
+D18-0215,2025-09-06,Rural,4,5,4549,N,6,5,Kasur,34,25–34,Woman,Higher secondary,Fixed broadband,Postpaid,72,35,3
+D18-0104,2025-10-20,Rural,3,4,2982,C,0,4,Multan,40,35–49,Man,Higher secondary,Mixed,Postpaid,4,60,6
+D18-0135,2025-09-27,Urban,5,7,3707,N,7,7,Multan,49,35–49,Man,Diploma,Mobile,Prepaid,46,80,8
+D18-0167,2025-05-26,Periurban,5,8,777,S,10,6,Kasur,39,35–49,Man,Primary or less,Mixed,Postpaid,67,76,11
+D18-0263,2025-01-16,Urban,3,3,2521,S,0,2,Kasur,51,50–64,Man,Primary or less,Mixed,Prepaid,27,45,9
+D18-0181,2025-05-17,Urban,3,5,599,S,4,4,Haripur,34,25–34,Woman,Diploma,Mobile,Postpaid,8,70,11
+D18-0291,2025-02-26,Rural,6,9,3873,N,10,11,Multan,58,50–64,Woman,Primary or less,Mobile,Postpaid,59,45,10
+D18-0040,2025-05-08,Periurban,3,5,5782,N,4,6,Sialkot,41,35–49,Man,Bachelor degree,Fixed broadband,Prepaid,49,77,2
+D18-0035,2025-04-29,Urban,5,11,1803,C,13,12,Multan,22,18–24,Man,Bachelor degree,Fixed broadband,Prepaid,38,66,7
+D18-0195,2025-10-24,Urban,5,7,3389,N,7,6,Multan,25,25–34,Man,Diploma,Mobile,Prepaid,29,56,3
+D18-0058,2025-07-05,Urban,7,8,2958,S,6,8,Haripur,20,18–24,Man,Higher secondary,Mixed,Postpaid,62,66,3
+D18-0004,2025-04-21,Periurban,,5,6838,N,7,5,Sialkot,42,35–49,Man,Higher secondary,Fixed broadband,Prepaid,23,90,10
+D18-0302,2025-04-28,Rural,5,9,4477,S,9,8,Kasur,37,35–49,Woman,Bachelor degree,Mixed,Prepaid,30,20,6
+D18-0160,2025-01-06,Periurban,4,5,3484,C,3,5,Kasur,44,35–49,Man,Higher secondary,Mixed,Prepaid,45,32,3
+D18-0225,2025-04-06,Rural,5,8,5647,C,9,7,Haripur,50,50–64,Woman,Primary or less,Mixed,Postpaid,37,36,12
+D18-0034,2025-07-30,Urban,6,9,5343,N,10,7,Kasur,61,50–64,Prefer not to say,Primary or less,Fixed broadband,Prepaid,26,32,4
+D18-0154,2025-04-21,Urban,4,4,1420,C,1,4,Kasur,36,35–49,Man,Postgraduate,Fixed broadband,Prepaid,30,100,5
+D18-0288,2025-07-09,Urban,5,6,2608,N,6,7,Haripur,37,35–49,Man,Primary or less,Fixed broadband,Postpaid,43,71,13
+D18-0005,16-Mar-2025,Periurban,4,5,4534,S,8,6,Haripur,61,50–64,Woman,Bachelor degree,Mobile,Prepaid,32,75,10
+D18-0225,2025-04-06,Rural,5,8,5647,C,9,7,Haripur,50,50–64,Woman,Primary or less,Mixed,Postpaid,37,36,12
+D18-0064,2025-12-08,Urban,2,1,364,S,1,2,Multan,27,25–34,Man,Diploma,Fixed broadband,Prepaid,19,67,6
+D18-0247,2025-02-08,Urban,7,5,6320,S,2,6,Haripur,38,35–49,Man,Diploma,Mixed,Postpaid,69,39,12
+D18-0287,2025-03-09,Urban,6,46,740,C,4,6,Kasur,62,50–64,Woman,Diploma,Fixed broadband,Postpaid,24,41,10
+D18-0309,2025-08-25,Urban,5,8,563,C,7,7,Haripur,40,35–49,Woman,Higher secondary,Fixed broadband,Postpaid,11,89,10
+D18-0238,2025-03-31,Rural,2,5,3261,N,6,5,Multan,68,65–80,Man,Bachelor degree,Mobile,Prepaid,7,65,10
+D18-0070,2025-11-04,Urban,6,7,,N,7,9,Haripur,50,50–64,Man,Postgraduate,Mixed,Prepaid,28,54,3
+D18-0240,2025-09-16,Periurban,7,10,1320,C,10,9,Multan,61,50–64,Woman,Postgraduate,Mobile,Prepaid,34,73,5
+D18-0162,2025-08-22,Urban,6,7,5326,C,4,6,Multan,56,50–64,Man,Secondary,Fixed broadband,Prepaid,69,62,6
+D18-0164,2025-12-28,Urban,5,7,1404,C,6,8,Haripur,28,25–34,Woman,Higher secondary,Fixed broadband,Postpaid,52,45,4
+D18-0272,2025-01-30,Urban,5,5,3744,S,4,5,Kasur,42,35–49,Man,Diploma,Mobile,Prepaid,49,44,3
+D18-0285,2025-11-12,Rural,,6,4019,C,6,8,Haripur,37,35–49,Man,Primary or less,Mobile,Prepaid,23,80,12
+D18-0161,2025-04-13,Rural,4,7,6118,S,4,8,Kasur,46,35–49,Man,Bachelor degree,Mobile,Postpaid,60,91,4
+D18-0079,2025-03-09,Urban,6,9,1485,N,10,8,Haripur,53,50–64,Woman,Secondary,Mobile,Postpaid,38,110,5
+D18-0128,2025-01-02,Rural,7,15,4000,C,15,15,Multan,64,50–64,Man,Bachelor degree,Mixed,Prepaid,53,77,12
+D18-0269,2025-09-30, periurban ,7,6,6149,S,5,7,Kasur,40,35–49,Woman,Postgraduate,Fixed broadband,Postpaid,16,50,3
+D18-0050,2025-05-31,Rural,5,6,2843,N,3,6,Sialkot,35,35–49,Woman,Diploma,Fixed broadband,Prepaid,37,17,10
+D18-0066,2025-08-23,Periurban,4,5,4583,N,4,5,Sialkot,20,18–24,Woman,Primary or less,Mixed,Postpaid,57,18,3
+D18-0218,2025-05-18,Urban,6,7,6756,C,5,6,Haripur,40,35–49,Man,Bachelor degree,Mixed,Prepaid,61,85,6
+D18-0200,2025-11-18,Periurban,7,10,1022,C,8,10,Sialkot,26,25–34,Woman,Primary or less,Mixed,Postpaid,58,111,3
+D18-0043,20-Feb-2025,Periurban,3,2,3756,C,3,3,Kasur,51,50–64,Woman,Diploma,Fixed broadband,Postpaid,1,51,4
+D18-0088,2025-10-20,Rural,4,4,6928,N,7,5,Haripur,79,65–80,Woman,Secondary,Fixed broadband,Prepaid,28,106,2
+D18-0045,2025-12-17,Periurban,5,8,5123,S,8,8,Sialkot,22,18–24,Man,Bachelor degree,Mixed,Postpaid,36,63,8
+D18-0228,2025-03-23,Rural,6,7,6416,N,7,8,Multan,22,18–24,Woman,Diploma,Mixed,Prepaid,58,45,7
+D18-0049,2025-09-18,Rural,3,7,5603,C,10,5,Multan,27,25–34,Woman,Higher secondary,Mobile,Prepaid,65,108,4
+D18-0132,2025-08-16,Rural,3,7,495,C,5,6,Multan,39,35–49,Woman,Diploma,Fixed broadband,Postpaid,34,63,12
+D18-0053,2025-08-13,Rural,6,9,1235,S,5,10,Sialkot,64,50–64,Man,Higher secondary,Mixed,Prepaid,58,62,9
+D18-0150,2025-11-07,Periurban,3,5,6526,S,7,5,Kasur,56,50–64,Woman,Secondary,Mixed,Prepaid,39,58,2
+D18-0303,2025-12-31,Rural,5,7,6910,C,5,9,Kasur,35,35–49,Man,Secondary,Mixed,Postpaid,44,63,10
+D18-0180,2025-07-09,Periurban,2,3,1922,N,6,2,Sialkot,28,25–34,Nonbinary,Primary or less,Fixed broadband,Postpaid,6,71,9
+D18-0267,2025-01-11,Urban,2,0,4964,S,1,0,Haripur,40,35–49,Man,Postgraduate,Fixed broadband,Prepaid,20,93,12
+D18-0011,2025-11-13,Periurban,5,5,1462,C,2,4,Haripur,35,35–49,Woman,Diploma,Mobile,Postpaid,67,54,5
+D18-0055,2025-11-02,Urban,,9,5431,S,8,9,Kasur,62,50–64,Man,Postgraduate,Mobile,Prepaid,29,77,13
+D18-0217,2025-08-08,Rural,5,10,4664,C,10,11,Sialkot,35,35–49,Man,Postgraduate,Mixed,Postpaid,49,21,11
+D18-0095,2025-05-15,Periurban,5,9,3406,C,10,11,Multan,44,35–49,Woman,Secondary,Mixed,Prepaid,78,76,11
+D18-0222,2025-04-25,Urban,7,8,6737,N,8,9,Haripur,37,35–49,Woman,Higher secondary,Mixed,Postpaid,57,11,11
+D18-0008,2025-01-23,Periurban,,5,703,C,5,5,Sialkot,36,35–49,Nonbinary,Higher secondary,Fixed broadband,Prepaid,10,81,11
+D18-0025,2025-09-25,Urban,3,4,4206,S,2,5,Haripur,41,35–49,Woman,Secondary,Fixed broadband,Postpaid,20,54,5
+D18-0275,2025-04-13,Rural,6,6,390,C,7,5,Multan,42,35–49,Man,Postgraduate,Fixed broadband,Postpaid,60,65,10
+D18-0098,2025-09-12,Periurban,5,5,3650,S,8,6,Haripur,63,50–64,Woman,Secondary,Mobile,Prepaid,47,47,11
+D18-0146,2025-09-29,Rural,2,4,3358,N,3,7,Kasur,49,35–49,Man,Secondary,Fixed broadband,Prepaid,51,101,4
+D18-0237,2025-05-27,Rural,4,6,3426,S,6,8,Sialkot,71,65–80,Man,Primary or less,Mobile,Prepaid,35,64,9
+D18-0039,2025-08-24,Periurban,2,6,6825,S,6,6,Sialkot,35,35–49,Man,Higher secondary,Fixed broadband,Postpaid,49,96,11
+D18-0271,2025-05-07,Rural,6,7,6446,S,9,9,Sialkot,41,35–49,Woman,Higher secondary,Mobile,Prepaid,48,9,4
+D18-0296,2025-09-21,Rural,5,11,5288,C,12,9,Multan,71,65–80,Woman,Diploma,Mixed,Prepaid,62,90,11
+D18-0129,2025-06-29,Rural,3,5,1358,S,5,6,Haripur,49,35–49,Man,Diploma,Mixed,Postpaid,37,75,13
+D18-0059,2025-09-26,Urban,5,7,408,C,9,7,Multan,60,50–64,Man,Bachelor degree,Mobile,Postpaid,57,57,8
+D18-0219,2025-05-01,Rural,5,9,2364,N,9,11,Multan,26,25–34,Man,Higher secondary,Mixed,Postpaid,50,12,9
+D18-0257,2025-11-05,Rural,6,8,1837,S,9,8,Kasur,34,25–34,Prefer not to say,Postgraduate,Fixed broadband,Prepaid,44,98,3
+D18-0057,2025-08-25,Periurban,5,10,4150,C,12,7,Kasur,48,35–49,Man,Bachelor degree,Mixed,Postpaid,39,20,8
+D18-0208,2025-11-14,Rural,4,10,2437,C,11,10,Haripur,46,35–49,Man,Bachelor degree,Fixed broadband,Prepaid,79,41,7
+D18-0226,2025-07-06,Urban,5,7,1876,C,6,6,Multan,40,35–49,Man,Higher secondary,Mobile,Postpaid,18,74,3
+D18-0044,2025-12-09,Periurban,4,6,6870,N,7,8,Haripur,68,65–80,Woman,Diploma,Fixed broadband,Postpaid,32,57,1
+D18-0166,2025-10-24,Urban,4,6,1832,C,9,5,Kasur,43,35–49,Woman,Primary or less,Mixed,Prepaid,35,50,2
+D18-0202,2025-12-14,Periurban,4,3,2365,N,4,3,Kasur,24,18–24,Woman,Bachelor degree,Mixed,Postpaid,34,36,3
+D18-0174,2025-01-24,Rural,6,7,2635,N,5,5,Kasur,53,50–64,Woman,Diploma,Fixed broadband,Postpaid,59,24,9
+D18-0210,2025-04-15,Periurban,3,4,6512,C,4,6,Kasur,66,65–80,Man,Bachelor degree,Fixed broadband,Postpaid,28,96,7
+D18-0168,2025-09-30,Periurban,3,7,4761,C,7,5,Kasur,41,35–49,Man,Secondary,Mobile,Prepaid,69,2,10
+D18-0126,2025-06-29,Periurban,2,2,2166,S,3,0,Kasur,72,65–80,Man,Postgraduate,Fixed broadband,Postpaid,76,68,7
+D18-0171,2025-10-29,Urban,5,7,1625,C,6,11,Multan,34,25–34,Woman,Postgraduate,Mixed,Postpaid,74,74,5
+D18-0193,2025-05-19,Periurban,4,7,3469,N,7,8,Sialkot,32,25–34,Man,Bachelor degree,Mixed,Postpaid,15,48,9
+D18-0250,2025-06-05,Urban,6,10,1373,N,9,12,Multan,53,50–64,Man,Primary or less,Fixed broadband,Prepaid,62,30,8
+D18-0141,2025-10-29,Rural,,9,338,S,11,8,Kasur,63,50–64,Man,Higher secondary,Mixed,Prepaid,22,81,12
+D18-0109,2025-04-28,Periurban,5,9,5320,C,10,11,Kasur,69,65–80,Woman,Higher secondary,Mobile,Prepaid,69,106,5
+D18-0123,2025-04-04,Urban,2,2,3217,S,1,3,Haripur,33,25–34,Man,Diploma,Mixed,Postpaid,4,98,8
+D18-0184,2025-02-02,Rural,3,3,4996,S,4,3,Haripur,33,25–34,Woman,Higher secondary,Mixed,Prepaid,38,98,7
+D18-0297,2025-07-31,Rural,7,14,2682,C,11,13,Sialkot,62,50–64,Prefer not to say,Primary or less,Mobile,Prepaid,91,40,4
+D18-0224,2025-07-30,Rural,4,7,6355,N,6,8,Multan,40,35–49,Man,Secondary,Mobile,Postpaid,58,32,6
+D18-0155,2025-01-28,Periurban,3,6,5075,N,5,5,Sialkot,38,35–49,Woman,Diploma,Mobile,Postpaid,39,32,11
+D18-0233,2025-10-13,Periurban,5,6,3246,N,9,5,Multan,34,25–34,Woman,Diploma,Mixed,Postpaid,27,23,6
+D18-0133,2025-07-27,Periurban,3,3,2659,C,5,4,Kasur,64,50–64,Man,Diploma,Fixed broadband,Prepaid,63,41,11
+D18-0061,2025-12-11,Urban,3,2,2785,C,2,2,Sialkot,54,50–64,Man,Primary or less,Fixed broadband,Postpaid,11,10,8
+D18-0203,2025-02-25,Periurban,2,2,2770,C,0,3,Sialkot,46,35–49,Woman,Bachelor degree,Fixed broadband,Prepaid,1,52,4
+D18-0082,2025-11-08,Rural,5,8,5270,C,7,7,Sialkot,37,35–49,Woman,Higher secondary,Mobile,Prepaid,40,68,7
+D18-0253,2025-05-07,Periurban,6,10,1574,C,7,11,Multan,43,35–49,Woman,Postgraduate,Fixed broadband,Postpaid,79,64,3
+D18-0089,2025-07-31,Periurban,6,7,3896,S,7,7,Sialkot,30,25–34,Man,Secondary,Fixed broadband,Postpaid,56,71,4
+D18-0072,2025-02-22,Periurban,3,6,3350,S,9,7,Kasur,36,35–49,Man,Bachelor degree,Mixed,Postpaid,20,95,11
+D18-0083,2025-04-06,Urban,2,5,6110,C,7,3,Haripur,50,50–64,Prefer not to say,Secondary,Fixed broadband,Prepaid,6,111,6
+D18-0111,2025-04-05,Urban,6,7,3990,C,7,7,Kasur,32,25–34,Man,Postgraduate,Mixed,Postpaid,52,55,2
+D18-0142,2025-12-17,Rural,7,11,2437,S,11,11,Multan,60,50–64,Man,Bachelor degree,Mixed,Postpaid,62,55,5
+D18-0244,2025-06-19,Rural,6,12,6052,C,14,12,Haripur,66,65–80,Man,Secondary,Mixed,Prepaid,36,68,7
+D18-0280,2025-09-17,Urban,3,8,6932,S,7,7,Haripur,30,25–34,Woman,Diploma,Fixed broadband,Postpaid,51,15,9
+D18-0117,2025-12-23,Rural,6,11,4074,C,11,10,Multan,55,50–64,Woman,Postgraduate,Mixed,Prepaid,76,21,12
+D18-0177,2025-08-28,Periurban,5,5,4769,S,7,4,Haripur,55,50–64,Man,Primary or less,Mobile,Prepaid,45,87,5
+D18-0003,2025-03-22,Urban,2,3,6463,N,1,0,Multan,48,35–49,Man,Primary or less,Fixed broadband,Postpaid,32,31,4
+D18-0298,2025-04-21,Rural,3,5,2626,C,6,4,Multan,60,50–64,Man,Primary or less,Mobile,Postpaid,13,39,8
+D18-0220,2025-11-13,Rural,7,10,4507,C,7,10,Haripur,37,35–49,Man,Diploma,Mobile,Postpaid,48,28,5
+D18-0205,2025-03-07,Urban,3,3,4623,C,4,5,Haripur,26,25–34,Man,Bachelor degree,Mobile,Postpaid,26,45,8
+D18-0056,2025-04-01,Rural,4,8,1300,C,11,9,Multan,36,35–49,Man,Bachelor degree,Mixed,Postpaid,40,62,2
+D18-0186,2025-01-16,Rural,5,7,4820,C,4,8,Multan,40,35–49,Man,Diploma,Mobile,Postpaid,33,44,11
+D18-0159,2025-05-31,Rural,7,12,1450,S,13,11,Haripur,41,35–49,Woman,Bachelor degree,Mobile,Postpaid,39,38,11
+D18-0086,2025-04-04,Periurban,6,12,5648,C,11,10,Haripur,41,35–49,Man,Primary or less,Mixed,Prepaid,64,76,11
+D18-0113,2025-07-11,Periurban,5,7,3031,C,4,6,Kasur,61,50–64,Man,Secondary,Mixed,Prepaid,61,37,11
+D18-0239,2025-03-27,Rural,4,8,6845,C,4,9,Kasur,39,35–49,Man,Higher secondary,Mixed,Postpaid,55,25,3
+D18-0262,2025-11-19,Periurban,6,10,3840,N,9,9,Kasur,55,50–64,Man,Postgraduate,Mobile,Prepaid,87,71,13
+D18-0283,2025-10-04,Rural,4,8,3757,N,11,6,Kasur,65,65–80,Woman,Higher secondary,Mixed,Postpaid,15,63,5
+D18-0254,2025-10-13,Urban,3,4,,S,6,5,Haripur,50,50–64,Woman,Secondary,Mobile,Prepaid,17,16,3
+D18-0068,2025-01-02,Rural,5,6,568,N,7,7,Sialkot,35,35–49,Woman,Primary or less,Mixed,Prepaid,43,77,8
+D18-0084,2025-12-12,Rural,2,8,4213,C,6,7,Haripur,49,35–49,Woman,Higher secondary,Mobile,Prepaid,44,97,4
+D18-0259,2025-04-20,Urban,7,7,2103,S,5,6,Haripur,35,35–49,Man,Bachelor degree,Mixed,Prepaid,43,87,4
+D18-0198,2025-07-23,Periurban,4,8,5529,N,12,8,Multan,49,35–49,Woman,Postgraduate,Fixed broadband,Postpaid,34,65,6
+D18-0304,2025-10-30,Rural,2,7,4836,S,5,8,Multan,34,25–34,Man,Primary or less,Fixed broadband,Postpaid,30,68,3
+D18-0122,2025-12-26,Rural,2,5,3380,N,3,6,Haripur,49,35–49,Man,Diploma,Fixed broadband,Postpaid,20,10,8
+D18-0091,2025-09-12,Periurban,2,4,1595,N,4,6,Kasur,49,35–49,Woman,Primary or less,Mixed,Prepaid,4,59,5
+D18-0230,2025-06-07,Periurban,3,5,6553,N,5,3,Multan,54,50–64,Man,Secondary,Fixed broadband,Postpaid,1,14,8
+D18-0046,2025-04-22,Rural,6,8,5066,S,7,7,Sialkot,43,35–49,Woman,Bachelor degree,Fixed broadband,Prepaid,42,103,9
+D18-0163,2025-09-02,Periurban,6,8,4450,N,7,8,Kasur,43,35–49,Man,Higher secondary,Fixed broadband,Prepaid,68,51,12
+D18-0002,2025-10-18,Urban,3,4,6755,C,3,5,Multan,33,25–34,Nonbinary,Bachelor degree,Fixed broadband,Postpaid,40,49,12
+D18-0144,2025-03-06,Periurban,4,3,5753,C,6,2,Sialkot,56,50–64,Man,Secondary,Mobile,Postpaid,43,75,6
+D18-0290,2025-04-15,Urban,7,13,2903,N,13,11,Multan,48,35–49,Man,Primary or less,Mixed,Postpaid,41,28,8
+D18-0248,2025-07-12,Periurban,5,7,6258,C,7,6,Kasur,33,25–34,Man,Secondary,Mobile,Prepaid,25,50,3
+D18-0241,2025-10-20,Rural,8,12,6328,C,15,14,Sialkot,69,65–80,Man,Secondary,Fixed broadband,Postpaid,61,38,10
+D18-0106,2025-10-20,Rural,2,7,2243,S,10,8,Haripur,31,25–34,Man,Higher secondary,Mobile,Prepaid,12,28,8
+D18-0063,2025-05-28,Urban,6,7,684,S,5,6,Kasur,60,50–64,Woman,Secondary,Mixed,Prepaid,70,87,8
+D18-0189,02-Nov-2025,Rural,5,8,2244,N,10,7,Kasur,50,50–64,Man,Higher secondary,Mixed,Prepaid,57,42,5
+D18-0201,2025-12-05,Rural,6,10,509,S,8,12,Sialkot,63,50–64,Prefer not to say,Diploma,Mobile,Postpaid,27,76,5
+D18-0252,2025-10-15,Periurban,7,10,5139,C,9,9,Multan,29,25–34,Prefer not to say,Diploma,Mixed,Postpaid,24,35,11
+D18-0071,2025-05-18,Periurban,5,3,3604,S,5,3,Kasur,60,50–64,Woman,Postgraduate,Mixed,Postpaid,45,47,6
+D18-0258,2025-10-30,Rural,7,11,6586,S,11,11,Haripur,30,25–34,Woman,Secondary,Fixed broadband,Postpaid,86,19,6
+D18-0022,2025-09-20,Rural,7,13,4012,C,12,14,Kasur,58,50–64,Man,Bachelor degree,Mixed,Prepaid,85,57,3
+D18-0062,2025-01-21,Periurban,4,7,6898,C,5,9,Sialkot,25,25–34,Woman,Primary or less,Fixed broadband,Postpaid,50,38,8
+D18-0172,2025-05-18,Periurban,3,2,4634,S,1,4,Sialkot,45,35–49,Man,Primary or less,Mixed,Prepaid,1,46,13
+D18-0151,2025-03-22,Periurban,5,5,5970,S,4,5,Multan,57,50–64,Man,Postgraduate,Mobile,Postpaid,41,30,5
+D18-0081,2025-05-31,Periurban,3,5,1366,S,8,6,Kasur,31,25–34,Woman,Primary or less,Mobile,Prepaid,17,91,12
+D18-0274,2025-01-29,Urban,5,2,3319,C,3,2,Multan,40,35–49,Man,Postgraduate,Mixed,Postpaid,34,63,10
+D18-0079,2025-03-09,Urban,6,9,1485,N,10,8,Haripur,53,50–64,Woman,Secondary,Mobile,Postpaid,38,110,5
+D18-0118,2025-05-26,Rural,4,5,5232,N,2,4,Kasur,39,35–49,Man,Secondary,Mobile,Postpaid,37,86,4
+D18-0242,2025-10-25,Periurban,3,unknown,2622,N,6,9,Multan,55,50–64,Woman,Postgraduate,Mixed,Postpaid,35,46,6
+D18-0152,2025-12-08,Urban,5,4,4026,N,7,6,Multan,45,35–49,Woman,Bachelor degree,Fixed broadband,Postpaid,46,58,6
+D18-0097,2025-04-29,Urban,4,5,6577,S,6,5,Multan,33,25–34,Woman,Higher secondary,Fixed broadband,Postpaid,24,54,12
+D18-0028,2025-01-25,Periurban,7,13,3580,S,12,14,Sialkot,39,35–49,Man,Bachelor degree,Fixed broadband,Prepaid,74,114,8
+D18-0196,2025-06-18, urban ,3,5,4737,N,7,5,Haripur,67,65–80,Prefer not to say,Higher secondary,Fixed broadband,Postpaid,1,54,10
+D18-0032,2025-09-29,Rural,5,5,3979,C,2,6,Kasur,37,35–49,Woman,Bachelor degree,Fixed broadband,Postpaid,58,60,9
+D18-0204,2025-10-25,Periurban,3,3,2834,C,3,4,Kasur,27,25–34,Woman,Diploma,Fixed broadband,Postpaid,27,83,6
+D18-0268,2025-06-20,Urban,4,3,1184,C,4,3,Haripur,58,50–64,Prefer not to say,Bachelor degree,Fixed broadband,Postpaid,51,84,10
+D18-0120,2025-04-03,Urban,4,8,1603,C,5,6,Sialkot,72,65–80,Woman,Postgraduate,Mixed,Postpaid,53,34,4
+D18-0149,2025-04-15,Urban,5,7,686,N,4,7,Kasur,30,25–34,Woman,Bachelor degree,Fixed broadband,Postpaid,13,106,5
+D18-0038,2025-04-16,Periurban,2,7,6630,C,5,6,Kasur,61,50–64,Man,Secondary,Mixed,Postpaid,45,54,6
+D18-0108,2025-04-28,Periurban,5,7,5969,C,9,9,Multan,37,35–49,Man,Diploma,Fixed broadband,Postpaid,36,45,11
+D18-0273,2025-04-24,Urban,2,0,5029,C,0,1,Haripur,35,35–49,Woman,Higher secondary,Mixed,Postpaid,39,39,6
+D18-0131,2025-05-12,Periurban,5,7,6151,N,7,6,Haripur,27,25–34,Man,Primary or less,Mixed,Postpaid,61,67,8
+D18-0078,2025-11-03,Rural,7,11,619,N,10,9,Kasur,33,25–34,Man,Diploma,Mixed,Postpaid,48,30,9
+D18-0229,2025-09-10,Urban,4,6,1467,C,6,8,Haripur,41,35–49,Woman,Primary or less,Mobile,Prepaid,35,52,6
+D18-0182,2025-12-22,Periurban,3,5,3461,C,4,6,Kasur,38,35–49,Man,Primary or less,Mobile,Prepaid,47,31,6
+D18-0074,2025-01-18,Urban,6,11,2984,C,11,12,Sialkot,49,35–49,Man,Postgraduate,Fixed broadband,Prepaid,27,75,11
+D18-0047,2025-03-27,Periurban,3,8,2595,C,7,7,Multan,23,18–24,Man,Primary or less,Fixed broadband,Postpaid,60,46,4
+D18-0145,2025-06-14,Urban,6,10,3278,S,13,9,Sialkot,41,35–49,Man,Postgraduate,Mixed,Postpaid,82,86,7
+D18-0236,2025-10-28,Urban,7,12,673,N,10,11,Kasur,60,50–64,Woman,Bachelor degree,Mobile,Prepaid,46,86,11
+D18-0183,2025-04-19,Rural,5,9,6871,C,10,8,Haripur,28,25–34,Woman,Primary or less,Fixed broadband,Prepaid,42,61,5
+D18-0310,2025-06-08,Periurban,4,4,6554,S,2,7,Multan,40,35–49,Woman,Higher secondary,Mobile,Postpaid,69,67,10
+D18-0033,2025-02-23,Rural,5,9,4692,C,10,9,Sialkot,44,35–49,Woman,Higher secondary,Fixed broadband,Prepaid,61,49,12
+D18-0314,2025-09-14,Urban,7,11,1324,C,10,11,Multan,31,25–34,Woman,Postgraduate,Fixed broadband,Postpaid,43,52,11
+D18-0261,2025-01-31,Periurban,4,7,1611,C,7,7,Kasur,44,35–49,Prefer not to say,Secondary,Fixed broadband,Prepaid,77,58,9
+D18-0216,2025-03-24,Periurban,3,5,4114,C,4,6,Sialkot,35,35–49,Woman,Postgraduate,Mixed,Postpaid,46,54,7
+D18-0179,2025-07-31,Rural,4,7,4690,C,8,7,Haripur,36,35–49,Woman,Secondary,Mobile,Prepaid,26,37,8
+D18-0249,2025-11-26,Periurban,3,1,673,C,2,0,Haripur,54,50–64,Woman,Higher secondary,Fixed broadband,Postpaid,13,109,5
+D18-0315,2025-10-12,Periurban,5,6,897,C,7,7,Sialkot,30,25–34,Man,Higher secondary,Fixed broadband,Postpaid,42,75,7
+D18-0020,2025-12-15,Urban,4,4,366,S,4,5,Multan,42,35–49,Man,Diploma,Mobile,Postpaid,33,98,1
+D18-0103,2025-06-08,Rural,3,8,6980,C,8,8,Haripur,52,50–64,Man,Secondary,Mixed,Prepaid,19,42,9
+D18-0134,2025-05-29,Rural,4,9,1800,C,7,8,Haripur,71,65–80,Man,Postgraduate,Mixed,Postpaid,34,32,4
+D18-0305,2025-07-03,Periurban,7,8,1586,N,8,10,Haripur,48,35–49,Man,Primary or less,Mixed,Postpaid,29,74,1
+D18-0024,2025-05-31,Urban,7,12,2610,C,13,11,Haripur,37,35–49,Woman,Secondary,Mixed,Prepaid,63,56,4
+D18-0077,2025-06-10,Rural,5,9,6238,C,10,9,Multan,29,25–34,Man,Secondary,Fixed broadband,Prepaid,20,54,3
+D18-0266,2025-10-03,Urban,4,9,6372,C,11,10,Haripur,71,65–80,Woman,Diploma,Mobile,Prepaid,29,97,10
+D18-0295,2025-03-07,Periurban,6,7,5650,N,4,7,Haripur,48,35–49,Woman,Higher secondary,Fixed broadband,Postpaid,41,59,8
+D18-0087,2025-07-30,Urban,4,6,3242,S,7,4,Multan,47,35–49,Man,Primary or less,Mobile,Postpaid,47,87,6
+D18-0231,2025-02-11,Urban,6,unknown,972,C,9,6,Kasur,37,35–49,Woman,Higher secondary,Fixed broadband,Prepaid,72,78,9
+D18-0232,2025-07-01,Rural,5,5,4830,C,3,5,Multan,55,50–64,Man,Postgraduate,Mixed,Postpaid,59,36,7
+D18-0029,2025-08-30,Periurban,6,9,6762,N,9,9,Sialkot,69,65–80,Man,Secondary,Mixed,Prepaid,26,97,8
+D18-0023,2025-06-29,Urban,4,4,3828,C,4,5,Haripur,32,25–34,Woman,Primary or less,Mixed,Prepaid,51,81,6
+D18-0093,2025-07-09,Periurban,5,7,4122,N,9,8,Multan,39,35–49,Woman,Postgraduate,Mobile,Postpaid,64,75,4
+D18-0006,15-Nov-2025,Urban,4,6,912,C,5,6,Haripur,46,35–49,Man,Diploma,Fixed broadband,Prepaid,62,18,7
+D18-0281,2025-02-09,Periurban,4,2,4307,N,2,1,Multan,24,18–24,Man,Postgraduate,Fixed broadband,Prepaid,33,83,2
+D18-0311,2025-05-13,Periurban,3,3,1664,C,4,2,Haripur,59,50–64,Man,Bachelor degree,Mobile,Postpaid,62,82,6
+D18-0073,2025-07-11,Urban,4,7,5764,N,7,9,Sialkot,30,25–34,Woman,Primary or less,Mixed,Prepaid,44,109,10
+D18-0300,2025-12-28,Urban,7,8,1588,S,6,9,Kasur,31,25–34,Man,Bachelor degree,Mobile,Postpaid,95,72,4
+D18-0209,2025-09-29,Periurban,6,9,5069,S,9,9,Sialkot,61,50–64,Woman,Diploma,Mixed,Postpaid,40,92,5
+D18-0107,2025-12-13,Rural,7,12,6089,C,12,10,Multan,52,50–64,Woman,Secondary,Mobile,Prepaid,73,71,3
+D18-0301,2025-07-19,Urban,3,7,4602,S,7,8,Haripur,67,65–80,Man,Secondary,Mixed,Prepaid,41,102,5
+D18-0021,2025-12-14,Periurban,3,4,570,S,5,6,Haripur,21,18–24,Man,Bachelor degree,Mobile,Postpaid,48,120,12
+D18-0036,2025-11-24,Rural,2,3,5041,S,4,3,Sialkot,39,35–49,Woman,Higher secondary,Mixed,Prepaid,62,80,4
+D18-0293,2025-05-29, urban ,5,5,5471,N,6,8,Haripur,37,35–49,Woman,Secondary,Fixed broadband,Prepaid,51,105,9
+D18-0130,2025-11-15,Rural,5,7,4622,C,4,8,Multan,24,18–24,Man,Secondary,Fixed broadband,Prepaid,74,55,8
+D18-0101,2025-05-22,Rural,6,8,3156,C,8,9,Sialkot,28,25–34,Man,Primary or less,Mobile,Prepaid,68,47,8
+D18-0102,2025-09-14,Periurban,2,3,1115,N,3,4,Sialkot,29,25–34,Woman,Bachelor degree,Mobile,Prepaid,12,80,2
+D18-0085,2025-04-08,Periurban,,9,4206,N,9,9,Kasur,39,35–49,Woman,Secondary,Mobile,Prepaid,57,65,3
+D18-0176,2025-03-28,Urban,6,9,,N,6,8,Haripur,55,50–64,Woman,Secondary,Mobile,Postpaid,50,88,11
+D18-0140,2025-10-28,Periurban,5,7,4638,N,9,7,Haripur,72,65–80,Woman,Postgraduate,Mixed,Prepaid,48,55,8
+D18-0156,2025-03-21,Rural,5,6,6426,C,5,8,Haripur,36,35–49,Woman,Primary or less,Mixed,Prepaid,39,107,8
+D18-0188,2025-11-27,Periurban,7,7,3823,C,5,5,Sialkot,39,35–49,Man,Primary or less,Mobile,Postpaid,44,15,8
+D18-0264,2025-11-05,Urban,7,8,6306,S,8,6,Multan,44,35–49,Man,Secondary,Mobile,Prepaid,61,50,10
+D18-0080,2025-03-16,Rural,5,5,2898,S,4,6,Kasur,35,35–49,Man,Bachelor degree,Fixed broadband,Postpaid,49,15,5
+D18-0105,2025-03-13,Rural,4,7,4953,C,6,7,Sialkot,43,35–49,Man,Primary or less,Mixed,Prepaid,46,88,5
+D18-0207,2025-08-06,Periurban,6,13,5894,C,13,13,Haripur,47,35–49,Woman,Primary or less,Fixed broadband,Prepaid,64,26,4
+D18-0054,2025-02-16,Urban,5,6,2004,S,5,5,Haripur,52,50–64,Man,Postgraduate,Fixed broadband,Prepaid,66,32,2
+D18-0270,2025-02-16,Periurban,5,7,2300,S,7,5,Multan,61,50–64,Woman,Primary or less,Mixed,Postpaid,57,56,3
+D18-0115,2025-06-19,Rural,7,9,6150,N,7,7,Kasur,62,50–64,Man,Bachelor degree,Fixed broadband,Postpaid,72,79,11
+D18-0192,2025-12-31,Urban,6,8,3297,N,5,6,Multan,44,35–49,Man,Higher secondary,Fixed broadband,Postpaid,75,42,8
+D18-0100,2025-10-29,Periurban,6,7,2699,N,8,8,Sialkot,23,18–24,Woman,Bachelor degree,Mixed,Prepaid,95,73,6
+D18-0090,2025-07-19,Periurban,2,4,6502,C,3,6,Multan,36,35–49,Man,Secondary,Mobile,Postpaid,32,97,8
+D18-0279,2025-12-06,Urban,6,9,5782,C,6,10,Multan,24,18–24,Nonbinary,Diploma,Mixed,Prepaid,66,33,5
+D18-0012,2025-01-14,Periurban,3,10,743,N,10,9,Haripur,50,50–64,Woman,Secondary,Mixed,Prepaid,10,38,4
+D18-0278,2025-10-17,Periurban,3,6,4787,S,5,7,Haripur,56,50–64,Man,Diploma,Mixed,Postpaid,2,87,10
+D18-0157,2025-07-29,Rural,3,3,1386,N,5,4,Multan,58,50–64,Man,Diploma,Fixed broadband,Prepaid,1,42,8
+D18-0060,2025-04-01,Rural,3,8,1663,C,9,10,Multan,53,50–64,Man,Postgraduate,Mixed,Prepaid,32,24,3
+D18-0016,2025-12-12,Urban,4,4,2622,N,5,6,Haripur,49,35–49,Man,Higher secondary,Mixed,Prepaid,48,57,6
+D18-0187,2025-02-16,Rural,7,7,3060,N,9,8,Haripur,62,50–64,Man,Secondary,Mixed,Postpaid,62,36,9
+D18-0251,2025-11-21,Rural,6,9,610,C,11,9,Haripur,63,50–64,Man,Secondary,Fixed broadband,Prepaid,45,21,8
+D18-0306,2025-12-27,Rural,6,10,6761,C,11,10,Haripur,42,35–49,Man,Higher secondary,Fixed broadband,Postpaid,34,66,11
+D18-0206,2025-02-22,Periurban,5,5,6236,N,7,8,Kasur,75,65–80,Woman,Secondary,Mixed,Postpaid,10,116,6
+D18-0094,2025-03-11,Rural,4,7,4523,C,6,9,Sialkot,63,50–64,Man,Secondary,Mixed,Prepaid,2,60,3
+D18-0065,2025-04-30,Rural,5,9,4979,S,9,10,Haripur,39,35–49,Man,Postgraduate,Mobile,Postpaid,60,110,4
+D18-0147,2025-01-18,Periurban,3,9,4570,S,10,7,Kasur,40,35–49,Man,Diploma,Mixed,Prepaid,23,24,9
+D18-0014,2025-08-02,Rural,5,12,6332,N,13,11,Multan,46,35–49,Woman,Bachelor degree,Mixed,Prepaid,35,106,0
+D18-0125,2025-02-21,Rural,3,6,2646,C,9,7,Kasur,54,50–64,Woman,Primary or less,Mixed,Postpaid,34,41,6
+D18-0015,2025-11-26,Rural,4,6,5074,S,4,6,Multan,30,25–34,Man,Higher secondary,Mobile,Prepaid,26,59,1
+D18-0069,2025-04-05,Rural,6,10,3929,N,10,10,Multan,19,18–24,Woman,Diploma,Mixed,Postpaid,41,46,5
+D18-0165,2025-12-07,Periurban,6,unknown,3116,N,9,5,Haripur,72,65–80,Woman,Diploma,Fixed broadband,Postpaid,70,85,9
+D18-0256,2025-04-25,Urban,2,46,6688,C,11,8,Sialkot,50,50–64,Woman,Bachelor degree,Mixed,Postpaid,14,109,10
+D18-0076,2025-05-30,Periurban,6,7,1006,N,7,9,Multan,20,18–24,Man,Higher secondary,Fixed broadband,Prepaid,32,96,6
+D18-0246,2025-08-30,Rural,2,5,6917,C,6,6,Kasur,48,35–49,Man,Bachelor degree,Mixed,Prepaid,32,51,7
+D18-0139,2025-08-10,Periurban,7,7,5114,S,8,6,Multan,48,35–49,Woman,Postgraduate,Fixed broadband,Prepaid,60,85,4
+D18-0235,2025-04-19,Periurban,4,2,5907,N,0,2,Sialkot,42,35–49,Woman,Diploma,Mobile,Prepaid,25,67,6
+D18-0197,2025-05-18,Urban,3,4,5197,C,8,4,Haripur,52,50–64,Man,Primary or less,Fixed broadband,Prepaid,22,79,7
+D18-0112,2025-10-16,Rural,7,12,6755,C,11,12,Kasur,42,35–49,Man,Primary or less,Mobile,Postpaid,60,10,7
+D18-0134,2025-05-29,Rural,4,9,1800,C,7,8,Haripur,71,65–80,Man,Postgraduate,Mixed,Postpaid,34,32,4
+D18-0227,2025-05-03,Urban,3,6,5592,C,5,6,Sialkot,44,35–49,Woman,Secondary,Mobile,Prepaid,55,38,8
+D18-0153,2025-01-18,Urban,3,5,2754,N,5,6,Kasur,60,50–64,Man,Postgraduate,Fixed broadband,Postpaid,67,68,4
+D18-0265,2025-04-25,Rural,3,8,4760,N,4,8,Sialkot,32,25–34,Woman,Diploma,Mixed,Prepaid,88,49,3
+D18-0067,2025-03-18,Urban,7,6,856,S,9,6,Multan,53,50–64,Man,Diploma,Mobile,Prepaid,85,85,5
+D18-0243,2025-07-24,Rural,3,8,5333,S,8,5,Haripur,64,50–64,Man,Primary or less,Mixed,Prepaid,29,16,2
+D18-0175,2025-09-21,Urban,3,7,692,S,6,8,Haripur,73,65–80,Woman,Bachelor degree,Fixed broadband,Prepaid,57,93,2
+D18-0191,2025-08-03,Periurban,7,6,5751,C,6,6,Haripur,54,50–64,Man,Postgraduate,Mixed,Prepaid,44,57,9
+D18-0121,2025-07-04,Rural,7,9,2508,C,8,9,Sialkot,66,65–80,Man,Postgraduate,Fixed broadband,Postpaid,65,69,4
+D18-0276,2025-01-24,Periurban,4,10,4362,N,11,10,Haripur,58,50–64,Man,Bachelor degree,Mobile,Postpaid,29,101,4
+D18-0299,2025-12-15,Rural,4,4,1707,C,4,5,Sialkot,26,25–34,Prefer not to say,Secondary,Mobile,Prepaid,68,99,5
